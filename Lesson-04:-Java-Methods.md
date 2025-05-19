@@ -91,7 +91,7 @@ public class ReefScapeScoring {
         boolean keepGoing = true;
 
         while (keepGoing) {
-			// Add logic to perform the main program loop
+            // Add logic to perform the main program loop
         }
 
         System.out.println("Your total score is: " + totalScore + " points. Great job!");
