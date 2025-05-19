@@ -119,13 +119,13 @@ public class ReefScapeGamePieceTracker {
         boolean running = true;
         while (running) {
             // Display menu
-			// TO DO: Create menu
+            // TO DO: Create menu
 
             int choice = scanner.nextInt();
             scanner.nextLine(); // Consume newline
 
             // Handle user input
-			// TO DO: Process user's input
+            // TO DO: Process user's input
         }
 
         scanner.close();
